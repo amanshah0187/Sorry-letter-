@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our Story | For Manshiii ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+--wine:#58152f;--dark:#210b1b;--pink:#f6bfd2;
+--gold:#e5c18b;--white:#fff5f8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+background:radial-gradient(circle at top,#7d294b,#310e27 65%,#190916);
+color:var(--white);font-family:Poppins,sans-serif;
+min-height:100vh;overflow-x:hidden;
+}
+#hearts{position:fixed;inset:0;pointer-events:none;z-index:0}
+.float{position:absolute;bottom:-30px;animation:up linear forwards;opacity:.65}
+@keyframes up{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.page{
+display:none;position:relative;z-index:1;min-height:100vh;
+padding:45px 20px 110px;align-items:center;
+justify-content:center;flex-direction:column;text-align:center;
+animation:fade .7s ease;
+}
+.page.active{display:flex}
+@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+.kicker{font-size:10px;letter-spacing:4px;color:var(--gold);margin-bottom:22px}
+h1,h2{font-family:"Playfair Display",serif;font-weight:400}
+h1{font-size:clamp(40px,10vw,76px);line-height:1.2}
+h2{font-size:clamp(30px,7vw,47px);margin-bottom:20px}
+.script{font-family:"Dancing Script",cursive;color:var(--pink);font-size:clamp(32px,7vw,52px)}
+.gold{color:var(--gold)}
+.sub{max-width:470px;font-size:13px;line-height:2.1;color:#f6dce6;margin:18px auto;font-weight:300}
+.card{
+width:min(100%,540px);padding:28px 23px;margin:13px auto;
+border:1px solid #f5d6e344;border-radius:25px;
+background:linear-gradient(140deg,#ffffff1c,#ffffff06);
+backdrop-filter:blur(16px);box-shadow:0 20px 55px #0004;
+}
+.card p{font-size:13px;line-height:2.15;color:#ffe9f0}
+.btn{
+border:1px solid var(--gold);border-radius:40px;
+padding:14px 25px;margin:12px 5px;
+background:linear-gradient(120deg,#e5a9c0,#f9d6e1);
+color:#58152f;font-weight:600;font-size:11px;
+letter-spacing:1px;cursor:pointer;transition:.3s;
+}
+.btn:hover{transform:translateY(-4px)}
+.btn.outline{background:transparent;color:white}
+.heart{font-size:53px;color:#ff9dbb;margin:20px;animation:beat 1.5s infinite}
+@keyframes beat{50%{transform:scale(1.2)}}
+.date{font-family:"Playfair Display";font-size:clamp(46px,12vw,78px);color:#f7bfd2}
+.line{width:65px;height:1px;background:var(--gold);margin:20px auto}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:520px;width:100%;margin:20px auto}
+.item{background:#ffffff12;border:1px solid #ffffff25;padding:18px 10px;border-radius:16px;font-size:12px;line-height:1.8}
+.item span{display:block;font-size:24px;margin-bottom:9px}
+.promise{text-align:left;padding:14px;margin:12px 0;background:#ffffff0c;border-left:2px solid var(--gold);font-size:12px;line-height:1.9}
+.letter{text-align:left;font-size:13px;line-height:2.2;color:#ffeaf0}
+.letter p{margin-bottom:17px}
+nav{
+display:none;position:fixed;bottom:0;left:0;width:100%;
+z-index:5;justify-content:center;align-items:center;gap:12px;
+padding:13px;background:#210b1bed;backdrop-filter:blur(15px);
+border-top:1px solid #ffffff22;
+}
+nav button{background:transparent;border:1px solid #ffffff45;color:white;border-radius:25px;padding:10px 16px;font-size:11px}
+nav button:disabled{opacity:.25}
+.counter{font-size:10px;color:var(--gold);letter-spacing:2px}
+@media(max-width:400px){.card{padding:23px 17px}.grid{gap:8px}.item{padding:15px 7px}}
+</style>
+</head>
+<body>
+<div id="hearts"></div>
+
+<!-- 1 WELCOME -->
+<section class="page active" id="p1">
+<div class="kicker">A PRIVATE LITTLE WORLD</div>
+<div class="script">For my favourite girl</div>
+<div class="heart">♡</div>
+<h1>My <span class="gold">Manshiii</span></h1>
+<p class="sub">Two special dates. One beautiful story. And a little surprise made with all my heart.</p>
+<button class="btn" onclick="go(2)">OPEN YOUR GIFT ♡</button>
+<div class="script">Only for you...</div>
+</section>
+
+<!-- 2 FIRST HELLO -->
+<section class="page" id="p2">
+<div class="kicker">CHAPTER ONE · THE BEGINNING</div>
+<h2>Our first <span class="gold">hello</span></h2>
+<div class="card">
+<div class="date">28.11.25</div>
+<div class="line"></div>
+<div class="script">Instagram · Our first conversation</div>
+<p>
+28 November 2025...<br><br>
+Instagram chat par hui ek simple si conversation.
+Us waqt shayad humein pata bhi nahi tha ki
+ye chhoti si baat ek din humari story ka
+itna special part ban jayegi.<br><br>
+Aaj uss first hello ko ek saal ho gaya.
+And honestly, I am grateful for that day. 🥹
+</p>
+</div>
+<button class="btn" onclick="go(3)">NEXT CHAPTER →</button>
+</section>
+
+<!-- 3 TALKING ANNIVERSARY -->
+<section class="page" id="p3">
+<div class="kicker">28 NOVEMBER 2026</div>
+<div class="script">Happy First Talking Anniversary</div>
+<h1>One year of <span class="gold">knowing you</span></h1>
+<div class="heart">♥</div>
+<div class="card">
+<div class="date">365 DAYS</div>
+<div class="line"></div>
+<p>
+Ek saal ho gaya uss pehli conversation ko.<br><br>
+Ek saal se tum meri life ki ek special person ho.
+Humari conversations, memories, hasi,
+narazgi aur saari chhoti-chhoti baatein
+mere liye meaningful hain.<br><br>
+Thank you for being a part of my journey.
+Happy first talking anniversary, Manshiii! 💗
+</p>
+</div>
+<button class="btn" onclick="go(4)">OUR SECOND SPECIAL DATE →</button>
+</section>
+
+<!-- 4 RELATIONSHIP ANNIVERSARY -->
+<section class="page" id="p4">
+<div class="kicker">CHAPTER TWO · OUR RELATIONSHIP</div>
+<h2>The day we became <span class="gold">US</span></h2>
+<div class="card">
+<div class="date">26.01.26</div>
+<div class="line"></div>
+<div class="script">Our relationship began ♡</div>
+<p>
+26 January 2026...<br><br>
+Ye woh din hai jab humari story ne
+ek naya chapter start kiya.<br><br>
+Aur 26 January 2027 ko humara
+first relationship anniversary hoga! 🥹❤️<br><br>
+I hope hum tab tak aur bhi beautiful memories
+create karein aur ek doosre ko aur achhe se samjhein.
+</p>
+</div>
+<div class="script">Two dates, one special story.</div>
+<button class="btn" onclick="go(5)">A LITTLE CONFESSION ♡</button>
+</section>
+
+<!-- 5 APOLOGY -->
+<section class="page" id="p5">
+<div class="kicker">SOMETHING FROM MY HEART</div>
+<h2>I'm truly <span class="gold">sorry</span></h2>
+<div class="card">
+<div class="script">Manshiii...</div>
+<div class="line"></div>
+<p>
+Pichhle do din humare beech jo bhi hua,
+uske liye main dil se sorry kehna chahta hoon.<br><br>
+Mujhe pata hai meri overthinking ki wajah se
+tumhe hurt hua. Main tumse bohot pyaar karta hoon
+aur kabhi-kabhi tumhe khone ka darr mere thoughts
+ko unnecessarily bada bana deta hai.<br><br>
+Lekin mujhe ye samajhna hai ki apne darr ko
+tum par gussa bankar nikalna sahi nahi hai.<br><br>
+I am sorry for my words and my behaviour.
+</p>
+</div>
+<button class="btn" onclick="go(6)">LET ME EXPLAIN ♡</button>
+</section>
+
+<!-- 6 TOUR -->
+<section class="page" id="p6">
+<div class="kicker">MY SIDE OF THE STORY</div>
+<h2>About the <span class="gold">tour</span></h2>
+<div class="card">
+<div class="script">I felt hurt too...</div>
+<div class="line"></div>
+<p>
+Jab tum school tour par gayi thi aur maine
+tumhari group photos dekhi, toh ek photo mein
+tumhare ex ko bhi dekha.<br><br>
+Us group mein 4-5 ladke aur ladkiyan the,
+lekin mera dhyaan usi photo par atak gaya.
+Woh tumhare peeche tha aur mujhe ye dekhkar
+sach mein bura laga.<br><br>
+Mere mind mein thoughts aane lage ki shayad
+tum dono ne baat ki hogi ya saath time spend
+kiya hoga. Lekin ye sab mere assumptions the,
+mujhe actual mein pata nahi tha kya hua tha.<br><br>
+Maine apne assumptions ko sach maan liya
+aur tumse galat tareeke se baat ki.<br><br>
+Main apni hurt feelings ko tumse share kar sakta tha,
+lekin tumhe hurt karna sahi nahi tha.
+I'm sorry, Manshiii.
+</p>
+</div>
+<button class="btn" onclick="go(7)">A PROMISE TO YOU →</button>
+</section>
+
+<!-- 7 REASONS -->
+<section class="page" id="p7">
+<div class="kicker">A FEW OF MY FAVOURITE THINGS</div>
+<h2>Why you're <span class="gold">special</span></h2>
+<div class="grid">
+<div class="item"><span>🌷</span>Your smile</div>
+<div class="item"><span>🦋</span>Your presence</div>
+<div class="item"><span>♡</span>Your little efforts</div>
+<div class="item"><span>✨</span>Your personality</div>
+<div class="item"><span>🥹</span>Our conversations</div>
+<div class="item"><span>💌</span>Our memories</div>
+<div class="item"><span>🎀</span>Your cute side</div>
+<div class="item"><span>❤️</span>Simply you</div>
+</div>
+<p class="sub">I don't love you because you're perfect. I love you because you're you.</p>
+<button class="btn" onclick="go(8)">MY PROMISES ♡</button>
+</section>
+
+<!-- 8 PROMISES -->
+<section class="page" id="p8">
+<div class="kicker">A BETTER VERSION OF ME</div>
+<h2>My promises to <span class="gold">you</span></h2>
+<div class="card">
+<div class="promise">♡ I will work on my overthinking instead of letting it control my reactions.</div>
+<div class="promise">♡ I will listen before making assumptions.</div>
+<div class="promise">♡ I will respect your friendships and personal space.</div>
+<div class="promise">♡ I will communicate when something hurts me instead of saying hurtful things.</div>
+<div class="promise">♡ I will try to build a relationship where both of us feel heard and respected.</div>
+<div class="promise">♡ I will show improvement through my actions, not just promises.</div>
+</div>
+<p class="sub">I know trust is built through consistent actions. I want to work towards that.</p>
+<button class="btn" onclick="go(9)">A LETTER FOR YOU 💌</button>
+</section>
+
+<!-- 9 LETTER -->
+<section class="page" id="p9">
+<div class="kicker">WORDS I WANTED YOU TO READ</div>
+<h2>Dear <span class="gold">Manshiii</span></h2>
+<div class="card">
+<div class="letter">
+<p>My dearest Manshiii, ❤️</p>
+<p>
+Sabse pehle, happy first talking anniversary!
+28 November 2025 ko Instagram par hui humari
+pehli conversation aaj bhi meri story ka
+ek bohot special part hai.
+</p>
+<p>
+Aur 26 January 2026... woh din bhi mere liye
+utna hi special hai, kyunki uss din humne
+apne relationship ka ek naya chapter start kiya.
+Do dates hain, lekin dono ki apni alag importance hai.
+</p>
+<p>
+Main jaanta hoon ki main kabhi-kabhi bohot
+overthink karta hoon. Tumhare tour ki photos mein
+tumhare ex ko dekhkar mujhe bura laga tha.
+Maine bohot kuch imagine kar liya aur bina
+sach jaane tumse galat baatein keh di.
+</p>
+<p>
+Main apni feelings tumse chhupana nahi chahta,
+lekin main ye bhi nahi chahta ki meri insecurity
+tumhari freedom ya happiness par effect kare.
+Mujhe apne reactions par kaam karna hai.
+</p>
+<p>
+Main tumse perfect hone ka promise nahi karunga,
+lekin apni mistakes ko accept karne aur
+khud ko better banane ki sincere koshish karunga.
+</p>
+<p>
+Thank you for every conversation, every smile,
+every little memory and for being a part
+of my life.
+</p>
+<p>
+I hope hum dono ek doosre ko aur achhe se samjhein,
+ek doosre ki feelings ki respect karein aur
+aage bohot saari beautiful memories banayein.
+</p>
+<p class="script">I love you, Manshiii. ♡</p>
+<p>Yours, with love. ❤️</p>
+</div>
+</div>
+<button class="btn" onclick="go(10)">THE LAST SURPRISE ♡</button>
+</section>
+
+<!-- 10 FINAL -->
+<section class="page" id="p10">
+<div class="kicker">OUR STORY IS STILL BEING WRITTEN</div>
+<div class="heart">♥</div>
+<div class="script">Happy First Talking Anniversary</div>
+<h1>My <span class="gold">Manshiii</span></h1>
+<div class="card">
+<div class="date">28.11.2026</div>
+<div class="line"></div>
+<p>
+One year since our first hello.<br>
+A new memory to celebrate.<br><br>
+And one more special date to look forward to...
+</p>
+<div class="date" style="font-size:43px;margin:20px">26.01.2027</div>
+<div class="script">Our First Relationship Anniversary</div>
+<div class="line"></div>
+<p>
+Do special dates, countless memories,
+and a story that we are still writing together.<br><br>
+Thank you for being my Manshiii. 🥹
+</p>
+</div>
+<h2 style="color:#f7bfd2">I LOVE YOU ♡</h2>
+<button class="btn" onclick="magic()">TAP FOR MAGIC ✨</button>
+<p class="script" id="magicText"></p>
+<div class="kicker" style="margin-top:30px">MADE WITH LOVE · ONLY FOR MANSHIII</div>
+</section>
+
+<nav id="nav">
+<button id="back" onclick="go(current-1)">← BACK</button>
+<span class="counter" id="count">1 / 10</span>
+<button id="forward" onclick="go(current+1)">NEXT →</button>
+</nav>
+
+<script>
+let current=1;
+const total=10;
+
+function go(n){
+ if(n<1||n>total)return;
+ document.getElementById('p'+current).classList.remove('active');
+ current=n;
+ document.getElementById('p'+current).classList.add('active');
+ document.getElementById('nav').style.display=current===1?'none':'flex';
+ document.getElementById('count').textContent=current+' / '+total;
+ document.getElementById('back').disabled=current===1;
+ document.getElementById('forward').disabled=current===total;
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function particle(){
+ const h=document.createElement('div');
+ h.className='float';
+ h.textContent=['♡','♥','✦','🌸','✨'][Math.floor(Math.random()*5)];
+ h.style.left=Math.random()*100+'%';
+ h.style.fontSize=(13+Math.random()*18)+'px';
+ h.style.animationDuration=(6+Math.random()*8)+'s';
+ document.getElementById('hearts').appendChild(h);
+ setTimeout(()=>h.remove(),15000);
+}
+setInterval(particle,450);
+
+function magic(){
+ for(let i=0;i<50;i++)setTimeout(particle,i*45);
+ document.getElementById('magicText').textContent=
+ 'Two dates. One beautiful story. Always grateful for you. ♡';
+}
+</script>
+</body>
+</html>
